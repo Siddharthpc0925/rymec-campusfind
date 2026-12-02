@@ -1,0 +1,10 @@
+{
+  "name": "campus-lost-and-found",
+  "version": "1.0.0",
+  "description": "CampusFind - Smart Student Lost & Found Portal with Live Preview, Smart Matching, and Vercel Serverless Backend",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static frontend + Vercel Serverless Functions ready'"
+  }
+}
